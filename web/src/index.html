@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jarvis Web</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 2rem; }
+      .row { display: flex; gap: 0.5rem; }
+      #log { white-space: pre-wrap; background: #111; color: #eee; padding: 1rem; border-radius: 8px; min-height: 160px; }
+      input[type="text"] { width: 420px; padding: 0.5rem; }
+      button { padding: 0.5rem 0.75rem; }
+      .muted { color: #666; }
+    </style>
+  </head>
+  <body>
+    <h1>Jarvis Web</h1>
+    <p class="muted">Type a command below, e.g. "create folder web-demo"</p>
+
+    <div class="row">
+      <input id="cmd" type="text" placeholder="Say: Hey Jarvis, create a folder named demo" />
+      <button id="send">Send</button>
+      <button id="ping">Ping API</button>
+      <button id="mic">🎤 Mic</button>
+      <button id="ask">❓ Ask</button>
+    </div>
+
+    <h3>Logs</h3>
+    <div id="log"></div>
+
+    <script>
+      const logEl = document.getElementById('log');
+      const cmdEl = document.getElementById('cmd');
+      const sendBtn = document.getElementById('send');
+      const micBtn = document.getElementById('mic');
+      const askBtn = document.getElementById('ask');
+      const pingBtn = document.getElementById('ping');
+
+      function log(line) {
+        const time = new Date().toLocaleTimeString();
+        logEl.textContent += `[${time}] ${line}\n`;
+        logEl.scrollTop = logEl.scrollHeight;
+      }
+
+      pingBtn.addEventListener('click', async () => {
+        try {
+          const res = await fetch('/api/ping');
+          const json = await res.json();
+          log('Ping: ' + JSON.stringify(json));
+        } catch (e) {
+          log('Ping failed: ' + e.message);
+        }
+      });
+
+      askBtn.addEventListener('click', async () => {
+        const q = prompt('Ask Jarvis a question:');
+        if (!q) return;
+        log('Q: ' + q);
+        try {
+          const res = await fetch('/api/ask', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ question: q }) });
+          const json = await res.json();
+          log('A: ' + (json?.answer || JSON.stringify(json)));
+          if ('speechSynthesis' in window) window.speechSynthesis.speak(new SpeechSynthesisUtterance(json?.answer || ''));
+        } catch (e) {
+          log('Ask failed: ' + e.message);
+        }
+      });
+
+      function normalizeSpeechCommand(text) {
+        // strip wake word
+        let t = String(text || '').trim();
+        const m = t.match(/^\s*hey\s+jarvis[,\s:]*/i);
+        if (m) t = t.slice(m[0].length);
+        return t;
+      }
+
+      async function sendCommand(textOverride) {
+        const input = (textOverride ?? cmdEl.value).trim();
+        if (!input) return;
+        log('> ' + input);
+        try {
+          const res = await fetch('/api/command', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ input, confirm: true })
+          });
+          const json = await res.json();
+          log('Result: ' + JSON.stringify(json));
+          // Handle suggestion/confirmation flows
+          if (json?.result?.suggestion && /Did you mean/.test(json?.result?.message || '')) {
+            const yes = confirm(json.result.message);
+            if (yes) {
+              // re-run with suggestion replacing the command
+              const suggested = input.replace(/open\s+\S+/, 'open ' + json.result.suggestion);
+              return sendCommand(suggested);
+            }
+          } else if (json?.result?.action === 'confirm' && json?.result?.message) {
+            const yes = confirm(json.result.message);
+            if (yes && json?.result?.command) {
+              // run confirmed dangerous command
+              const res2 = await fetch('/api/command', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ input: `run ${json.result.command}`, confirm: true })
+              });
+              const json2 = await res2.json();
+              log('Confirmed: ' + JSON.stringify(json2));
+            }
+          }
+          // basic TTS
+          if ('speechSynthesis' in window) {
+            const reply = json?.result?.message || 'Done';
+            window.speechSynthesis.speak(new SpeechSynthesisUtterance(reply));
+          }
+        } catch (e) {
+          log('Error: ' + e.message);
+        }
+        cmdEl.value = '';
+      }
+
+      sendBtn.addEventListener('click', () => sendCommand());
+      cmdEl.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') sendCommand();
+      });
+
+      // Mic via Web Speech API
+      micBtn.addEventListener('click', () => {
+        const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!SR) {
+          log('SpeechRecognition not supported.');
+          return;
+        }
+        const rec = new SR();
+        rec.lang = 'en-US';
+        rec.interimResults = false;
+        rec.onresult = (e) => {
+          const spoken = e.results[0][0].transcript;
+          log('🎙️ ' + spoken);
+          // allow only if wake word present or already typed
+          if (/^\s*hey\s+jarvis/i.test(spoken)) {
+            const cmd = normalizeSpeechCommand(spoken);
+            if (cmd) sendCommand(cmd);
+          } else {
+            log('Say "Hey Jarvis" to activate.');
+          }
+        };
+        rec.onerror = (e) => log('Mic error: ' + (e.error || 'unknown'));
+        rec.start();
+      });
+    </script>
+  </body>
+  </html>
+
+

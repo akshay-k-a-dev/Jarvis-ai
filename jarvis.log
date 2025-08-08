@@ -1,0 +1,266 @@
+[2025-08-08T15:53:36.946Z] INFO: Jarvis CLI starting...
+[2025-08-08T16:00:13.030Z] INFO: Web server listening on http://localhost:3000
+[2025-08-08T16:00:39.626Z] INFO: Jarvis CLI starting...
+[2025-08-08T16:03:22.705Z] INFO: COMMAND: create a folder named demo in desktop
+[2025-08-08T16:03:24.116Z] INFO: AI suggested commands: mkdir -p ~/Desktop/demo
+[2025-08-08T16:03:24.117Z] INFO: ACTION: Run command - mkdir -p ~/Desktop/demo
+[2025-08-08T16:03:51.260Z] INFO: COMMAND: open firefox
+[2025-08-08T16:03:51.262Z] ERROR: Command API failed
+[2025-08-08T16:04:04.091Z] INFO: COMMAND: open app firefox
+[2025-08-08T16:04:04.092Z] ERROR: Command API failed
+[2025-08-08T16:05:27.370Z] INFO: COMMAND: delete demo dir from desktop
+[2025-08-08T16:05:29.480Z] INFO: COMMAND: delete demo dir from desktop
+[2025-08-08T16:05:32.294Z] INFO: AI suggested commands: rm -rf ~/Desktop/demo
+[2025-08-08T16:05:32.295Z] INFO: ACTION: Run command - rm -rf ~/Desktop/demo
+[2025-08-08T16:05:33.649Z] INFO: AI suggested commands: rm -rf ~/Desktop/demo
+[2025-08-08T16:05:33.650Z] INFO: ACTION: Run command - rm -rf ~/Desktop/demo
+[2025-08-08T16:06:01.153Z] INFO: COMMAND: open new folder in desktop
+[2025-08-08T16:06:01.153Z] ERROR: Command API failed
+[2025-08-08T16:24:55.796Z] INFO: COMMAND: open firefix
+[2025-08-08T16:24:55.797Z] ERROR: Command API failed
+[2025-08-08T16:30:24.580Z] INFO: COMMAND: open firefox
+[2025-08-08T16:30:24.580Z] ERROR: Command API failed
+[2025-08-08T16:31:40.422Z] INFO: COMMAND: create a react app in downloads and set up a demo landing page of google
+[2025-08-08T16:31:42.484Z] INFO: AI suggested commands: npx create-react-app downloads/google-landing-page && cd downloads/google-landing-page && npm start
+[2025-08-08T16:31:42.485Z] INFO: ACTION: Run command - npx create-react-app downloads/google-landing-page
+[2025-08-08T16:32:08.916Z] INFO: COMMAND: create a react app in downloads and set up a demo landing page of google
+[2025-08-08T16:32:24.332Z] WARN: AI suggestion failed: 
+[2025-08-08T16:37:44.138Z] INFO: create-react-app is deprecated.
+
+You can find a list of up-to-date React frameworks on react.dev
+For more info see:https://react.dev/link/cra
+
+This error message will only be shown once per install.
+
+Creating a new React app in /tmp/jarvis-ai/downloads/google-landing-page.
+
+Installing packages. This might take a couple of minutes.
+Installing react, react-dom, and react-scripts with cra-template...
+
+
+added 1324 packages in 3m
+
+269 packages are looking for funding
+  run `npm fund` for details
+
+Initialized a git repository.
+
+Installing template dependencies using npm...
+
+added 17 packages, and changed 1 package in 8s
+
+269 packages are looking for funding
+  run `npm fund` for details
+Removing template package using npm...
+
+
+removed 1 package, and audited 1341 packages in 5s
+
+269 packages are looking for funding
+  run `npm fund` for details
+
+9 vulnerabilities (3 moderate, 6 high)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+Created git commit.
+
+Success! Created google-landing-page at /tmp/jarvis-ai/downloads/google-landing-page
+Inside that directory, you can run several commands:
+
+  npm start
+    Starts the development server.
+
+  npm run build
+    Bundles the app into static files for production.
+
+  npm test
+    Starts the test runner.
+
+  npm run eject
+    Removes this tool and copies build dependencies, configuration files
+    and scripts into the app directory. If you do this, you can’t go back!
+
+We suggest that you begin by typing:
+
+  cd /tmp/jarvis-ai/downloads/google-landing-page
+  npm start
+
+Happy hacking!
+[2025-08-08T16:37:44.139Z] ERROR: Command API failed
+[2025-08-08T16:39:27.053Z] INFO: COMMAND: open firefox
+[2025-08-08T16:39:27.053Z] ERROR: Command API failed
+[2025-08-08T16:43:57.283Z] INFO: COMMAND: who is the pm of india
+[2025-08-08T16:44:00.318Z] WARN: AI suggestion failed: Unterminated string in JSON at position 161 (line 1 column 162)
+[2025-08-08T16:48:51.894Z] INFO: COMMAND: hey jarvis
+[2025-08-08T16:51:30.804Z] INFO: COMMAND: open firefix
+[2025-08-08T16:51:30.805Z] ERROR: Command API failed
+[2025-08-08T16:52:19.128Z] INFO: COMMAND: open firefix
+[2025-08-08T16:52:19.128Z] ERROR: Command API failed
+[2025-08-08T16:55:00.355Z] INFO: COMMAND: open firefix
+[2025-08-08T16:55:00.355Z] ERROR: Command API failed
+[2025-08-08T16:57:31.255Z] INFO: Web server listening on http://localhost:3000
+[2025-08-08T16:57:39.482Z] INFO: COMMAND: open firefix
+[2025-08-08T16:57:40.483Z] INFO: ACTION: Run command - firefox
+[2025-08-08T16:57:51.577Z] INFO: COMMAND: hi
+[2025-08-08T16:58:03.702Z] INFO: COMMAND: open chromium
+[2025-08-08T16:58:03.842Z] INFO: ACTION: Run command - chromium-bsu
+[2025-08-08T16:58:44.748Z] INFO: COMMAND: open chrome
+[2025-08-08T16:59:12.708Z] INFO: COMMAND: open libreoffice
+[2025-08-08T16:59:12.727Z] INFO: ACTION: Run command - libreoffice
+[2025-08-08T16:59:21.700Z] WARN: Warning: failed to launch javaldx - java may not function correctly
+[2025-08-08T17:01:03.518Z] INFO: COMMAND: create a react summy app in downloads dir
+[2025-08-08T17:01:04.538Z] INFO: AI suggested commands: mkdir -p ~/Downloads/react-summy-app && cd ~/Downloads/react-summy-app && npx create-react-app react-summy-app
+[2025-08-08T17:01:04.547Z] INFO: ACTION: Run command - mkdir -p ~/Downloads/react-summy-app
+[2025-08-08T17:01:04.568Z] INFO: ACTION: Run command - cd ~/Downloads/react-summy-app
+[2025-08-08T17:01:04.626Z] INFO: ACTION: Run command - npx create-react-app react-summy-app
+[2025-08-08T17:02:06.617Z] INFO: COMMAND: hi
+[2025-08-08T17:02:18.908Z] INFO: COMMAND: who is the pm of insia
+[2025-08-08T17:04:42.045Z] INFO: Creating a new React app in /tmp/jarvis-ai/react-summy-app.
+
+Installing packages. This might take a couple of minutes.
+Installing react, react-dom, and react-scripts with cra-template...
+
+
+added 1324 packages in 2m
+
+269 packages are looking for funding
+  run `npm fund` for details
+
+Initialized a git repository.
+
+Installing template dependencies using npm...
+
+added 17 packages, and changed 1 package in 54s
+
+269 packages are looking for funding
+  run `npm fund` for details
+Removing template package using npm...
+
+
+removed 1 package, and audited 1341 packages in 5s
+
+269 packages are looking for funding
+  run `npm fund` for details
+
+9 vulnerabilities (3 moderate, 6 high)
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+Created git commit.
+
+Success! Created react-summy-app at /tmp/jarvis-ai/react-summy-app
+Inside that directory, you can run several commands:
+
+  npm start
+    Starts the development server.
+
+  npm run build
+    Bundles the app into static files for production.
+
+  npm test
+    Starts the test runner.
+
+  npm run eject
+    Removes this tool and copies build dependencies, configuration files
+    and scripts into the app directory. If you do this, you can’t go back!
+
+We suggest that you begin by typing:
+
+  cd react-summy-app
+  npm start
+
+Happy hacking!
+[2025-08-08T17:08:52.442Z] INFO: Web server listening on http://localhost:3000
+[2025-08-08T17:10:23.829Z] INFO: POST /api/ask -> 200 in 12230ms
+[2025-08-08T17:12:57.623Z] INFO: COMMAND: react summy app in downlaod dir are empty populate the important files with code and and start develeopment server
+[2025-08-08T17:13:01.819Z] INFO: AI suggested commands: mkdir -p ~/Downloads/react-summy-app && cd ~/Downloads/react-summy-app && npx create-react-app . && cd ./src && rm -rf App.css App.js App.test.js logo.svg && echo '// App.js' > App.js && echo 'import React from \"react\";' >> App.js && echo 'function App() { return (<h1>Hello, world!</h1>); }' >> App.js && echo 'export default App;' >> App.js && echo '// index.css' > index.css && echo 'body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Roboto\", \"Oxygen\", \"Ubuntu\", \"Cantarell\", \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;}' >> index.css && echo 'code { font-family: source-code-pro, Menlo, Monaco, Consolas, \"Courier New\", monospace;}' >> index.css && npm start
+[2025-08-08T17:13:01.834Z] INFO: ACTION: Run command - mkdir -p ~/Downloads/react-summy-app
+[2025-08-08T17:13:01.880Z] INFO: ACTION: Run command - cd ~/Downloads/react-summy-app
+[2025-08-08T17:13:01.898Z] INFO: ACTION: Run command - npx create-react-app .
+[2025-08-08T17:13:18.024Z] ERROR: Command API failed
+[2025-08-08T17:13:18.026Z] INFO: POST /api/command -> 500 in 20404ms
+[2025-08-08T17:18:24.921Z] INFO: Web server listening on http://localhost:3000
+[2025-08-08T17:18:31.606Z] INFO: COMMAND: hello
+[2025-08-08T17:18:31.613Z] INFO: POST /api/command -> 200 in 8ms
+[2025-08-08T17:21:51.268Z] INFO: COMMAND: generate a vanilla html css js app in ./ai-vanilla
+[2025-08-08T17:22:16.937Z] INFO: AI suggested commands: mkdir ./ai-vanilla && cd ./ai-vanilla && echo '<!DOCTYPE html><html><head><title>AI Vanilla App</title><style>body { font-family: sans-serif; }</style></head><body><script src="script.js"></script></body></html>' > index.html && echo '// Your JavaScript code here' > script.js
+[2025-08-08T17:22:16.948Z] INFO: ACTION: Run command - mkdir ./ai-vanilla
+[2025-08-08T17:22:16.988Z] INFO: ACTION: Run command - cd ./ai-vanilla
+[2025-08-08T17:22:17.001Z] INFO: ACTION: Run command - echo '<!DOCTYPE html><html><head><title>AI Vanilla App</title><style>body { font-family: sans-serif; }</style></head><body><script src="script.js"></script></body></html>' > index.html
+[2025-08-08T17:22:17.025Z] INFO: ACTION: Run command - echo '// Your JavaScript code here' > script.js
+[2025-08-08T17:22:17.038Z] INFO: POST /api/command -> 200 in 25769ms
+[2025-08-08T17:23:23.913Z] INFO: COMMAND: generate an express api in ./ai-express
+[2025-08-08T17:23:26.650Z] INFO: AI suggested commands: mkdir ./ai-express && cd ./ai-express && npm init -y && npm install express body-parser
+[2025-08-08T17:23:26.660Z] INFO: ACTION: Run command - mkdir ./ai-express
+[2025-08-08T17:23:26.681Z] INFO: ACTION: Run command - cd ./ai-express
+[2025-08-08T17:23:26.695Z] INFO: ACTION: Run command - npm init -y
+[2025-08-08T17:23:27.604Z] INFO: Wrote to /tmp/jarvis-ai/package.json:
+
+{
+  "name": "jarvis-ai",
+  "version": "1.0.0",
+  "description": "A CLI-first AI assistant for system-level tasks",
+  "main": "cli/index.js",
+  "scripts": {
+    "start": "node cli/index.js",
+    "dev": "node cli/index.js",
+    "server": "node web/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "assistant",
+    "automation"
+  ],
+  "author": "Jarvis AI",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.0",
+    "chalk": "^5.3.0",
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  },
+  "type": "module",
+  "devDependencies": {}
+}
+[2025-08-08T17:23:27.612Z] INFO: ACTION: Run command - npm install express body-parser
+[2025-08-08T17:23:34.371Z] INFO: added 10 packages, changed 3 packages, and audited 93 packages in 7s
+
+19 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+[2025-08-08T17:23:34.373Z] INFO: POST /api/command -> 200 in 10460ms
+[2025-08-08T17:24:59.842Z] INFO: POST /api/ask -> 200 in 11142ms
+[2025-08-08T17:25:06.661Z] INFO: COMMAND: Q:what is next js
+[2025-08-08T17:25:25.104Z] INFO: POST /api/command -> 200 in 18443ms
+[2025-08-08T17:28:49.041Z] INFO: Web server listening on http://localhost:3000
+[2025-08-08T17:29:09.301Z] INFO: GET /api/ping -> 304 in 5ms
+[2025-08-08T17:29:15.941Z] INFO: COMMAND: what is next js
+[2025-08-08T17:29:17.089Z] INFO: POST /api/command -> 200 in 1147ms
+[2025-08-08T17:30:07.531Z] INFO: COMMAND: create a demo next app after creating  a dir named nextjs in desktop and start the dev server
+[2025-08-08T17:30:10.552Z] INFO: ACTION: Write code - /home/akshayka/desktop and start the dev server/home/akshayka/desktop/nextjs/package.json
+[2025-08-08T17:30:10.553Z] INFO: ACTION: Write code - /home/akshayka/desktop and start the dev server/home/akshayka/desktop/nextjs/pages/index.js
+[2025-08-08T17:30:10.554Z] INFO: ACTION: Write code - /home/akshayka/desktop and start the dev server/home/akshayka/desktop/nextjs/pages/about.js
+[2025-08-08T17:30:10.555Z] INFO: Codegen wrote 3 files to /home/akshayka/desktop and start the dev server
+[2025-08-08T17:30:10.555Z] INFO: Post-scaffold checks at /home/akshayka/desktop and start the dev server
+[2025-08-08T17:30:10.558Z] INFO: No post-scaffold actions applicable
+[2025-08-08T17:30:10.559Z] INFO: POST /api/command -> 200 in 3029ms
+[2025-08-08T17:32:03.393Z] INFO: COMMAND: remove all files in desktop/temp downlaods
+[2025-08-08T17:32:05.544Z] INFO: ACTION: Delete folder - /tmp/jarvis-ai/desktop/temp downloads
+[2025-08-08T17:32:05.545Z] INFO: POST /api/command -> 200 in 2152ms
+[2025-08-08T17:32:42.639Z] INFO: COMMAND: create a txt file called hello world in desktop/temp downloads dir
+[2025-08-08T17:32:43.504Z] INFO: ACTION: Write code - /tmp/jarvis-ai/desktop/temp downloads/hello_world.txt
+[2025-08-08T17:32:43.504Z] INFO: Codegen wrote 1 files to /tmp/jarvis-ai/desktop/temp downloads
+[2025-08-08T17:32:43.505Z] INFO: Post-scaffold checks at /tmp/jarvis-ai/desktop/temp downloads
+[2025-08-08T17:32:43.506Z] INFO: No post-scaffold actions applicable
+[2025-08-08T17:32:43.507Z] INFO: POST /api/command -> 200 in 868ms
